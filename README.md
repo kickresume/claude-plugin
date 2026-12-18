@@ -8,4 +8,4 @@ Install the plugin and connect the Kickresume connector from the plugin's Connec
 
 ## Data
 
-The plugin sends the resume content you share with Claude to Kickresume's servers through the Kickresume MCP server. Drafts are stored by Kickresume and expire 30 days after the last save. Anyone with a draft's preview link can view it. The plugin itself stores nothing and contacts no other services. See https://www.kickresume.com for Kickresume's privacy policy.
+The plugin sends the resume content you share with Claude to Kickresume's servers through the Kickresume MCP server. Drafts are stored by Kickresume and expire 30 days after the last save. Anyone with a draft's preview link can view it. The plugin itself stores nothing and contacts no other services. Kickresume's privacy policy: https://www.kickresume.com/privacy/
