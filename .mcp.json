@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kickresume": {
+      "type": "http",
+      "url": "https://mcp-app.kickresume.com/common/mcp"
+    }
+  }
+}

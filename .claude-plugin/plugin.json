@@ -1,0 +1,9 @@
+{
+  "name": "kickresume",
+  "displayName": "Kickresume",
+  "version": "1.0.0",
+  "description": "Build, edit and tailor your resume with Claude through the Kickresume connector, with a live preview and one click to finish the design in Kickresume.",
+  "author": { "name": "Kickresume", "url": "https://www.kickresume.com" },
+  "homepage": "https://www.kickresume.com",
+  "license": "MIT"
+}
